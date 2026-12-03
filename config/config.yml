@@ -1,5 +1,5 @@
 modelRoles:
-  slow: openai-codex/gpt-6.2-astra:high
+  slow: openai-codex/gpt-6.2-astra:medium
   tiny: openai-codex/gpt-6-luna:low
   vision: openai-codex/gpt-6.2-sol:medium
   plan: openai-codex/gpt-6.2-astra:medium
@@ -9,8 +9,8 @@ modelRoles:
   memory: openai-codex/gpt-6-luna:low
   advisor: openai-codex/gpt-6.2-astra:medium
   image: openai-codex/gpt-image-2
-  default: openai-codex/gpt-6.2-astra:medium
-  smol: openai-codex/gpt-6.2-sol
+  default: openai-codex/gpt-6.2-sol:high
+  smol: openai-codex/gpt-6.2-sol:medium
 symbolPreset: nerd
 composer:
   shape: band
