@@ -1,7 +1,5 @@
 modelRoles:
   slow: openai-codex/gpt-6.2-astra:high
-  smol: openai-codex/gpt-6.2-sol:low
-  default: openai-codex/gpt-6.2-sol:medium
   tiny: openai-codex/gpt-6-luna:low
   vision: openai-codex/gpt-6.2-sol:medium
   plan: openai-codex/gpt-6.2-astra:medium
@@ -11,6 +9,8 @@ modelRoles:
   memory: openai-codex/gpt-6-luna:low
   advisor: openai-codex/gpt-6.2-astra:medium
   image: openai-codex/gpt-image-2
+  default: openai-codex/gpt-6.2-astra:medium
+  smol: openai-codex/gpt-6.2-sol
 symbolPreset: nerd
 composer:
   shape: band
@@ -89,7 +89,7 @@ task:
   completionProbe: false
   showResolvedModelBadge: true
   eager: default
-hideThinkingBlock: true
+hideThinkingBlock: false
 recap:
   enabled: false
 tier:
