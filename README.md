@@ -81,6 +81,8 @@ A matching `config/profiles/<name>.yml` replaces that seed without merging.
 Existing profiles are never reseeded; edits to repository templates affect new profiles only.
 Optional models and personality templates are also first-launch seeds.
 The default seed disables omp self-updates (`update.auto: false`); manage omp versions by rebuilding the image.
+It also blocks agent `read` calls to `session://` and disables the eval archive
+helper. Normal file reads and manual session resume remain available.
 
 After initialization, use native `/settings`, `config set`, or the profile's saved
 `config.yml`. Those changes persist across container restarts.

@@ -99,6 +99,15 @@ personality: default
 interruptMode: immediate
 tools:
   approvalMode: yolo
+toolInterceptor:
+  enabled: true
+  rules:
+    - tools: read
+      pattern: 'session://'
+      flags: i
+      message: "Past-session reads are disabled. Use the current checkout."
+archive:
+  enabled: false
 power:
   sleepPrevention: "off"
 features:
