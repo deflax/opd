@@ -1,13 +1,13 @@
 modelRoles:
-  slow: openai-codex/gpt-6.2-astra:medium
+  slow: openai-codex/gpt-6.3-astra:medium
   tiny: openai-codex/gpt-6-luna:low
   vision: openai-codex/gpt-6.2-sol:medium
-  plan: openai-codex/gpt-6.2-astra:medium
+  plan: openai-codex/gpt-6.3-astra:medium
   commit: openai-codex/gpt-6-luna:medium
-  task: openai-codex/gpt-6.2-astra:medium
+  task: openai-codex/gpt-6.3-astra:medium
   judge: typesafe/jev-latest
   memory: openai-codex/gpt-6-luna:low
-  advisor: openai-codex/gpt-6.2-astra:medium
+  advisor: openai-codex/gpt-6.3-astra:medium
   image: openai-codex/gpt-image-2
   default: openai-codex/gpt-6.2-sol:high
   smol: openai-codex/gpt-6.2-sol:medium
@@ -80,9 +80,9 @@ task:
   agentModelOverrides:
     scout: openai-codex/gpt-6-luna
     sonic: openai-codex/gpt-6-luna
-    task: openai-codex/gpt-6.2-astra
-    reviewer: openai-codex/gpt-6.2-astra
-    security-reviewer: openai-codex/gpt-6.2-astra
+    task: openai-codex/gpt-6.3-astra
+    reviewer: openai-codex/gpt-6.3-astra
+    security-reviewer: openai-codex/gpt-6.3-astra
   disabledAgents: []
   enableEffort: true
   maxEffort: high
