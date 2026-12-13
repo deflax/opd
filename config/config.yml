@@ -9,7 +9,7 @@ modelRoles:
   memory: openai-codex/gpt-6-luna:low
   advisor: openai-codex/gpt-6.3-astra:medium
   image: openai-codex/gpt-image-2
-  default: openai-codex/gpt-6.2-sol:high
+  default: openai-codex/gpt-6.2-sol:medium
   smol: openai-codex/gpt-6.2-sol:medium
 symbolPreset: nerd
 composer:
