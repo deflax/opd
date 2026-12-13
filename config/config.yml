@@ -2,7 +2,7 @@ modelRoles:
   slow: openai-codex/gpt-6.3-astra:medium
   tiny: openai-codex/gpt-6-luna:low
   vision: openai-codex/gpt-6.2-sol:medium
-  plan: openai-codex/gpt-6.3-astra:medium
+  plan: openai-codex/gpt-6.2-sol:medium
   commit: openai-codex/gpt-6-luna:medium
   task: openai-codex/gpt-6.3-astra:medium
   judge: typesafe/jev-latest
